@@ -1,0 +1,139 @@
+$bg-dark: #141519;
+$bg-card: #23252b;
+$orange-primary: #f47521;
+$orange-hover: #ff8c42;
+$text-white: #ffffff;
+$text-gray: #a0a0a0;
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: $bg-dark;
+  border-radius: 12px;
+  font-family: 'Roboto', 'Helvetica Neue', sans-serif;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  color: $text-white;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: $text-white;
+  margin-bottom: 10px;
+  letter-spacing: -1px;
+
+  &::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: $orange-primary;
+    margin-top: 8px;
+    border-radius: 2px;
+  }
+}
+
+.subtitle {
+  color: $text-gray;
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+.inputArea {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.input {
+  flex: 1;
+  padding: 15px 20px;
+  background-color: $bg-card;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  color: $text-white;
+  font-size: 1.1rem;
+  transition: border-color 0.3s ease;
+
+  &:focus {
+    outline: none;
+    border-color: $orange-primary;
+  }
+
+  &::placeholder {
+    color: #5a5e6b;
+  }
+}
+
+.addButton {
+  padding: 0 30px;
+  background-color: $orange-primary;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+
+  &:hover {
+    background-color: $orange-hover;
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.animeList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.animeItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: $bg-card;
+  padding: 18px 25px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+  border-left: 0px solid $orange-primary;
+
+  &:hover {
+    transform: translateX(5px);
+    border-left-width: 5px;
+  }
+}
+
+.itemName {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: $text-white;
+}
+
+.deleteButton {
+  background: transparent;
+  color: #5a5e6b;
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+
+  .animeItem:hover & {
+    color: #ff4d4d;
+  }
+
+  &:hover {
+    background-color: rgba(255, 77, 77, 0.1);
+  }
+}
